@@ -1,0 +1,8 @@
+dataset: FD003
+epochs: 10
+batch_size: 32
+model: deep_lstm
+learning_rate: 0.001
+log_dir: logs/
+model_dir: models/
+seed: 42
